@@ -1,6 +1,6 @@
 # Hi there 👋
 I am an systems software/systems engineer who has a vested interest in fluid dynamics, intelligence gathering, and direct energy weapons.
-
+ 
 <details>
 <summary>
   More about me
