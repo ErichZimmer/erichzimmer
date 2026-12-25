@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="54" height="28" viewBox="0 0 54 28">
+  <rect width="54" height="28" rx="6" fill="#0969da"/>
+  <path d="M14 8h6v6m0-6-8 8m-1-6H7v11h11v-4" fill="none" stroke="#fff"
+        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="36" y="18" fill="#fff" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Site</text>
+</svg>

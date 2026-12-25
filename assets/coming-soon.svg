@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+  <rect width="360" height="240" rx="8" fill="#f0f5fa"/>
+  <g fill="#52677c" text-anchor="middle">
+    <circle cx="164" cy="102" r="4"/>
+    <circle cx="180" cy="102" r="4"/>
+    <circle cx="196" cy="102" r="4"/>
+    <text x="180" y="141" font-family="Arial, sans-serif" font-size="18">Coming soon</text>
+  </g>
+</svg>
