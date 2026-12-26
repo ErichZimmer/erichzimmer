@@ -6,23 +6,24 @@ I am an systems software/systems engineer who has a vested interest in fluid dyn
   More about me
 </summary>
   
-## Github Stats:
-<div>
-  <a href>
-    <img 
-      align="center" 
-      src=https://github-stats-extended.vercel.app/api/top-langs?username=erichzimmer&langs_count=4&theme=transparent
-    />
-  </a>
-  
-  <a href>
-    <img 
-      align="center" 
-      src=https://github-stats-extended.vercel.app/api?username=erichzimmer&include_all_commits=true&theme=transparent
-    />
-  </a>
-</div>
+## GitHub Stats
 
+<table role="presentation">
+  <tr>
+    <td>
+      <img
+        src="https://github-stats-extended.vercel.app/api/top-langs?username=erichzimmer&amp;langs_count=4&amp;card_width=392&amp;theme=transparent&amp;hide_border=true"
+        width="640"
+        alt="Erich Zimmer's four most used programming languages">
+    </td>
+    <td>
+      <img
+        src="https://github-stats-extended.vercel.app/api?username=erichzimmer&amp;include_all_commits=true&amp;card_width=408&amp;line_height=35&amp;theme=transparent&amp;hide_border=true"
+        width="640"
+        alt="Erich Zimmer's GitHub stars, commits, pull requests, issues, contributions and rank">
+    </td>
+  </tr>
+</table>
 
 ## About
 I am a computer scientist and research enthusiast who strives to make an impact on the open source community by making powerful, safe, and secure software and hardware to bolster research output, whether that be in fluid dynamics or in the intelligence/other communities. By taking industry standards into account during the development and testing of open source products, it is hoped that the code developed and utilized can be used for both learning and research purposes. As such, most projects I will be working on or contributing to will include extensive documentation on the reasoning behind their implementations.
